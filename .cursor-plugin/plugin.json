@@ -1,0 +1,15 @@
+{
+  "name": "o0",
+  "displayName": "o0",
+  "version": "1.0.0",
+  "description": "Your startup's goals, projects and tasks in o0, from inside Cursor.",
+  "author": {
+    "name": "Objective0",
+    "url": "https://o0.app"
+  },
+  "homepage": "https://o0.app",
+  "repository": "https://github.com/Objective0/o0-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["project-management", "okrs", "goals", "tasks", "startups"],
+  "logo": "assets/logo.svg"
+}
